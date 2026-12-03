@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body{margin:0;
+    font-family:Arial;
+    display:flex;
+}
+nav{width:180px;
+    height:100vh;
+    background:lightblue;
+    position:fixed;
+    padding:15px;
+}
+nav a{display:block;
+    color:#fff;
+    padding:8px;
+    text-decoration:none;
+}
+nav a:hover{background:#3b5bdb;
+}
+main{margin-left:210px;
+    padding:20px;flex:1;
+}
+section{border:1px solid #ccc;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:8px;
+}
+.grid{display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+.box{background:#edf1fb;
+    padding:10px;
+    text-align:center;
+}
+.wrap{overflow-x:auto;
+}
+table{border-collapse:collapse;
+    width:100%;
+}
+th,td{border:1px solid #999;
+    padding:6px;
+}
+th{background:#ddd;
+}
+footer{
+    color:#fff;
+    padding:10px;
+    text-align:center;
+}
+body{
+    background-color:ghostwhite;
+}
+@media(max-width:600px)
+{body{display:block}nav{position:static;
+width:auto;
+height:auto}main{margin:0}.grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#dash">Dashboard</a>
+  <a href="#profile">Profile</a>
+  <a href="#time">Timetable</a>
+  <a href="#att">Attendance</a>
+  <a href="#res">Results</a>
+  <a href="#ann">Announcements</a>
+</nav>
+<main>
+  <section id="dash">
+    <h2>Welcome, Aarav!</h2>
+    <div class="grid">
+      <div class="box">Attendance<br><b>87%</b></div>
+      <div class="box">CGPA<br><b>8.6</b></div>
+      <div class="box">Subjects<br><b>4</b></div>
+    </div>
+  </section>
+  <section id="profile">
+    <h2>Profile</h2>
+    <ul>
+      <li>Name: Aarav Sharma</li>
+      <li>Roll No: 22CS045</li>
+      <li>Department: CSE</li>
+      <li>Year: 3rd</li>
+    </ul>
+  </section>
+  <section id="time">
+    <h2>Timetable</h2>
+    <div class="wrap"><table>
+      <tr><th>Day</th><th>9-10</th><th>10-11</th><th>11-12</th></tr>
+      <tr><td>Mon</td><td>DS</td><td>OS</td><td>DBMS</td></tr>
+      <tr><td>Tue</td><td>CN</td><td>DS</td><td>Maths</td></tr>
+      <tr><td>Wed</td><td>OS</td><td>DBMS</td><td>CN</td></tr>
+    </table></div>
+  </section>
+  <section id="att">
+    <h2>Attendance</h2>
+    <div class="wrap"><table>
+      <tr><th>Subject</th><th>Attended</th><th>%</th></tr>
+      <tr><td>DS</td><td>44/48</td><td>92%</td></tr>
+      <tr><td>OS</td><td>40/45</td><td>89%</td></tr>
+      <tr><td>CN</td><td>33/42</td><td>79%</td></tr>
+    </table></div>
+  </section>
+  <section id="res">
+    <h2>Results</h2>
+    <div class="wrap"><table>
+      <tr><th>Subject</th><th>Marks</th><th>Grade</th></tr>
+      <tr><td>DS</td><td>90</td><td>O</td></tr>
+      <tr><td>OS</td><td>83</td><td>A+</td></tr>
+      <tr><td>CN</td><td>72</td><td>A</td></tr>
+    </table></div>
+  </section>
+  <section id="ann">
+    <h2>Announcements</h2>
+    <ul>
+      <li>Exams start on 15 Dec.</li>
+      <li>Tech Fest registration open.</li>
+    </ul>
+  </section>
+</main>
+</body>
+<footer>Greenfield College, Hyderabad | info@greenfield.edu</footer>
+</html>
